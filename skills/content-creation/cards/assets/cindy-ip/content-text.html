@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Content Text — Cindy IP</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  .card {
+    width: 1080px;
+    height: 1350px;
+    background: linear-gradient(160deg, #1a1a1a 0%, #2d2d2d 100%);
+    position: relative;
+    overflow: hidden;
+    font-family: 'Noto Serif SC', serif;
+    display: flex;
+    flex-direction: column;
+    padding: 80px 90px 100px;
+  }
+  .top-label {
+    display: inline-block;
+    background: rgba(179,160,255,0.15);
+    border: 1px solid rgba(179,160,255,0.4);
+    color: #b3a0ff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    padding: 8px 20px;
+    border-radius: 6px;
+    margin-bottom: 48px;
+    align-self: flex-start;
+  }
+  .title {
+    font-weight: 900;
+    font-size: 88px;
+    color: #ffffff;
+    line-height: 1.25;
+    margin-bottom: 64px;
+  }
+  .title span {
+    color: #ff90d1;
+  }
+  .bullets {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .bullet {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+  }
+  .bullet-mark {
+    flex-shrink: 0;
+    font-size: 44px;
+    color: #ff90d1;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-top: 2px;
+  }
+  .bullet-text {
+    font-size: 44px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.55;
+  }
+  .bottom {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 32px;
+    margin-top: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+  .takeaway {
+    font-size: 36px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.7);
+    line-height: 1.4;
+  }
+  .takeaway span {
+    color: #ffffff;
+  }
+  .handle {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.3);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-label">STEP 01</div>
+  <div class="title">标题关键词<br><span>粉色强调</span></div>
+  <div class="bullets">
+    <div class="bullet">
+      <div class="bullet-mark">→</div>
+      <div class="bullet-text">第一个要点内容写在这里</div>
+    </div>
+    <div class="bullet">
+      <div class="bullet-mark">→</div>
+      <div class="bullet-text">第二个要点内容写在这里</div>
+    </div>
+    <div class="bullet">
+      <div class="bullet-mark">→</div>
+      <div class="bullet-text">第三个要点内容写在这里</div>
+    </div>
+  </div>
+  <div class="bottom">
+    <div class="takeaway">总结句，<span>关键词加粗白色</span></div>
+    <div class="handle">@cindy大女主养成中</div>
+  </div>
+</div>
+</body>
+</html>

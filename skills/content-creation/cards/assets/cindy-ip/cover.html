@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Cover — Cindy IP</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=DM+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  .card {
+    width: 1080px;
+    height: 1350px;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Noto Serif SC', serif;
+  }
+  .photo {
+    position: absolute;
+    inset: 0;
+    background-image: url('PHOTO_PATH');
+    background-size: cover;
+    background-position: center top;
+  }
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(160deg, rgba(0,0,0,0.80), rgba(10,0,20,0.88));
+  }
+  /* 纯渐变底（无照片时启用，注释掉 .photo） */
+  .gradient-only {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(160deg, #1a1a1a 0%, #2d2d2d 100%);
+    display: none;
+  }
+  .ep-tag {
+    position: absolute;
+    top: 72px;
+    left: 90px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 0.12em;
+    z-index: 1;
+  }
+  .center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0 90px;
+    z-index: 1;
+  }
+  .title {
+    font-weight: 900;
+    font-size: 108px;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 32px;
+  }
+  .title span {
+    color: #ff90d1;
+  }
+  .subtitle {
+    font-size: 44px;
+    font-weight: 400;
+    color: rgba(255,255,255,0.75);
+    line-height: 1.5;
+    margin-bottom: 48px;
+  }
+  .steps-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .step-pill {
+    background: rgba(179,160,255,0.15);
+    border: 1px solid rgba(179,160,255,0.4);
+    color: #b3a0ff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 6px;
+    letter-spacing: 0.05em;
+  }
+  .handle {
+    position: absolute;
+    bottom: 72px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: rgba(255,255,255,0.35);
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="photo"></div>
+  <div class="overlay"></div>
+  <div class="ep-tag">MARKETING 干货</div>
+  <div class="center">
+    <div class="title">大标题<br><span>粉色关键词</span></div>
+    <div class="subtitle">副标题说明文字</div>
+    <div class="steps-row">
+      <div class="step-pill">STEP 01</div>
+      <div class="step-pill">STEP 02</div>
+      <div class="step-pill">STEP 03</div>
+      <div class="step-pill">STEP 04</div>
+    </div>
+  </div>
+  <div class="handle">@cindy大女主养成中</div>
+</div>
+</body>
+</html>
