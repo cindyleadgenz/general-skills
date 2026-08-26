@@ -1,8 +1,9 @@
 # General Skills
 
 General-purpose Claude Code skills for marketing, CRO, growth, and content creation.
+Also doubles as a personal-agent starter kit — see `CLAUDE.md`, `MEMORY.md`, `memory/`, and `scripts/inject-context.sh` (merged in from the former `personal-agent-template` repo).
 
-> **51 skills** across 5 categories.
+> **49 skills** across 5 categories.
 
 ---
 
@@ -12,16 +13,14 @@ General-purpose Claude Code skills for marketing, CRO, growth, and content creat
 
 | Skill | Trigger | Description |
 |---|---|---|
-| `content-gen` | `/content-gen` | LeadGenz 内容自动化 V4A |
 | `content-strategy` | `/content-strategy` | 内容策略规划 |
 | `copywriting` | `/copywriting` | 文案撰写 |
 | `copy-editing` | `/copy-editing` | 文案编辑润色 |
 | `ad-creative` | `/ad-creative` | 广告创意 |
 | `image` | `/image` | AI 图片生成 |
 | `social-content` | `/social-content` | 社交媒体内容 |
-| `social-cards` | `/social-cards` | 社交媒体卡片 |
 | `video` | `/video` | 视频脚本/策略 |
-| `cards` | `/cards` | HTML 字卡生成 |
+| `cards` | `/cards` | HTML 字卡生成 / 社交媒体卡片 |
 
 ### Marketing (`skills/marketing/`)
 
@@ -86,12 +85,4 @@ General-purpose Claude Code skills for marketing, CRO, growth, and content creat
 
 ---
 
-## LeadGenz Content Pipeline
-
-| Folder | Trigger | Description |
-|---|---|---|
-| `v4a-leadgenz/` | `/content-gen` | LeadGenz 内容自动化完整流程 V4A |
-
----
-
-*Last updated: 2026-05-28*
+*Last updated: 2026-08-26*
